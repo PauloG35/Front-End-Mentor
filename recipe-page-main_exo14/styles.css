@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    --White: hsl(0, 0%, 100%);
+    --Stone100: hsl(30, 54%, 90%);
+    --Stone150: hsl(30, 18%, 87%);
+    --Stone600: hsl(30, 10%, 34%);
+    --Stone900: hsl(24, 5%, 18%);
+    --Brown800: hsl(14, 45%, 36%);
+    --Rose800: hsl(332, 51%, 32%);
+    --Rose50: hsl(330, 100%, 98%);
+
+    /*La police par défaut*/
+    font-size: 16px;
+    font-family: 'Outfit';
+    color: var(--DarkCharcoal);
+
+    /* Vite fait : pour enlever la barre de scroll en bas*/
+    overflow-x: hidden;
+}
+
+main{
+    background-color: var(--White);
+    font-family: "Outfit";
+    padding: 30px;
+    width: 750px;
+    border-radius: 20px;
+    flex-direction: column;
+}
+
+#wrapper{
+    width: 100vw;
+    min-height: 100vh;
+    line-height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--Stone100);
+}
+
+#preparation{
+    background-color: var(--Rose50);
+    padding: 15px;
+    line-height: 30px;
+    border-radius: 10px;
+    justify-content: center;
+    margin-bottom: 20px; 
+    margin-top: 10px;   
+}
+
+#ingredient{
+    line-height: 30px;
+    border-bottom: 15px;
+}
+
+#nutrition{
+    flex-direction: column-reverse;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+ul{
+    list-style-position: inside ;
+}
+
+ol{
+    list-style-position: inside;
+}
+
+h1{
+    color: var(--Stone900);
+    margin: 10px;
+    font-family: "Young serif";
+    font-weight: 375%;
+    display: flex;
+    margin-bottom: 20px;
+}
+
+h2{
+    color: var(--Brown800);
+    font-family: "Young serif";
+    line-height: 30px;
+}
+
+h3{
+    color: var(--Rose800);
+}
+
+p{
+    margin: 10px;
+    margin-bottom: 10px;
+}
+
+img{
+    width: 100%;
+    border-radius: 16px;
+    
+}
+
+#separ{
+    background-color: var(--Stone150);
+    height: 2px;
+    margin: 10px;
+}
+
+#sepion{
+    background-color: var(--Stone150);
+    height: 2px;
+    margin: 7px;
+}
+
+table{
+    margin-top:20px;
+    width:100%;
+}
+td:nth-child(even){
+    color: var(--nutmeg);
+    font-weight: bold;
+}
+td{
+    margin:0;
+    padding:0;
+    height:2rem;
+    border-bottom: solid 1px var(--LightGrey);
+    text-emphasis-color: var(--DarkCharcoal);
+}
+
+/*div{
+    margin-top: 25px;
+    border-bottom: solid 0,1px var(--LightGrey);
+    padding-bottom: 25px;
+}/* */
+
+
+
+li.marker{
+    color: var(--DarkCharcoal);
+    font-weight: bold;
+}
+
+li{
+    padding-left: 15px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
